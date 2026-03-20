@@ -1,0 +1,1 @@
+# t_obrazovanie1
